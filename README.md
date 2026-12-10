@@ -37,8 +37,8 @@
 先克隆仓库。仓库包含推理所需的三个 ONNX 权重和所有内置样图。
 
 ```sh
-git clone https://github.com/lijinhai255/helmet-detection-demo.git
-cd helmet-detection-demo
+git clone https://github.com/lijinhai255/helmet-detection.git
+cd helmet-detection
 ```
 
 **使用 Docker。** 在仓库根目录运行以下命令，首次构建会下载依赖。CPU 即可完成推理。
