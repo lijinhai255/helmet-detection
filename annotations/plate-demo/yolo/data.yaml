@@ -1,0 +1,5 @@
+names:
+  0: leftover_food
+  1: sauce
+train: images/train
+val: images/val

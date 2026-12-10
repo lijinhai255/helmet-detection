@@ -1,0 +1,3 @@
+data/images/train/plate-pasta.jpg
+data/images/train/plate-salad.jpg
+data/images/train/plate-traces.jpg

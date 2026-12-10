@@ -1,0 +1,11 @@
+.venv/
+.venv-train/
+node_modules/
+dist/
+__pycache__/
+.DS_Store
+.env
+.env.*
+runs/
+*.cache
+server/models/foodseg103.onnx
